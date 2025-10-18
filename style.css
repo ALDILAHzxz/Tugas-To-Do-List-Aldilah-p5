@@ -1,0 +1,136 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background :linear-gradient(to bottom, #031798, #103883, #1395db); 
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+    text-shadow: 0 0 10px #ffffff, 0 0 20px #00ffff, 0 0 30px #00bfff;
+    font-size: 30px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    color: white;
+    align-items: center;
+}
+
+h1:hover {
+    text-shadow: 0 0 20px #fff, 0 0 30px #00ffff, 0 0 40px #00bfff, 0 0 50px #0099ff;
+}
+
+form {
+    background-color: white;
+    color: black;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    width: 320px;
+    margin: 0 auto;
+    border: 2px solid #87ceeb;
+    transition: 0.3s;
+}
+
+form:hover {
+    border-color: #00ffff;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid lightgray;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: blue;
+    outline: none;
+    box-shadow: 0 0 10px rgba(0,0,255,0.3);
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: deepskyblue;
+    transform: scale(1.05);
+}
+
+#pesanError {
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-top: 5px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+ul li {
+    background-color: white;
+    color: #333;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+ul li:hover {
+    border-color: #00bfff;
+    box-shadow: 0 0 15px #00bfff;
+}
+
+ul li.selesai {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
+
+.invalid {
+    border-color: red;
+}
+
+.valid {
+    border-color: green;
+}
+
+.tombol-hapus {
+    background-color: crimson;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tombol-hapus:hover {
+    background-color: red;
+    transform: scale(1.1);
+}
